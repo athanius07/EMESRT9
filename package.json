@@ -1,0 +1,9 @@
+{
+  "name": "emesrt-l7l8l9-tracker-v6-no-blobs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/functions": "^2.6.0"
+  }
+}
